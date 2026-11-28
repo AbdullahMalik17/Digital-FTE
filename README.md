@@ -11,9 +11,9 @@
 [![Stars](https://img.shields.io/github/stars/AbdullahMalik17/Digital-FTE?style=flat-square)](https://github.com/AbdullahMalik17/Digital-FTE/stargazers)
 [![Commits](https://img.shields.io/github/commit-activity/m/AbdullahMalik17/Digital-FTE?style=flat-square)](https://github.com/AbdullahMalik17/Digital-FTE/commits/main)
 [![Security: A · Skills Directory](https://www.skillsdirectory.com/api/skills/abdullahmalik17-digital-fte-orchestrator/badge)](https://www.skillsdirectory.com/skills/abdullahmalik17-digital-fte-orchestrator)
-[![Skills Directory Author](https://img.shields.io/badge/Skills%20Directory-12%20Skills%20(Grade%20A)-10b981?style=flat-square&logo=claude&logoColor=white)](https://skillsdirectory.com/authors/abdullahmalik17)
+[![Skills Directory Author](https://img.shields.io/badge/Skills%20Directory-21%20Skills%20(20%20Grade%20A)-10b981?style=flat-square&logo=claude&logoColor=white)](https://www.skillsdirectory.com/authors/abdullahmalik17)
 [![Snyk Security](https://snyk.io/test/github/AbdullahMalik17/Digital-FTE/badge.svg)](https://snyk.io/test/github/AbdullahMalik17/Digital-FTE)
-[![Badges Registry](https://img.shields.io/badge/Badges%20Registry-37%20Found-blueviolet?style=flat-square)](./BADGES.md)
+[![Badges Registry](https://img.shields.io/badge/Badges%20Registry-50%20Found-blueviolet?style=flat-square)](./BADGES.md)
 [![Built for Hackathon](https://img.shields.io/badge/Built%20for-AI%20Employee%20Hackathon%202026-purple?style=flat-square)](https://github.com/AbdullahMalik17/Digital-FTE)
 
 - **Docs**: Run `npx mintlify dev docs` (see `docs/README.md`) and add your deployed docs URL here.
@@ -99,7 +99,7 @@ The brain that routes every task to the right tool and AI model based on complex
 | **Odoo ERP** | Creates invoices, logs vendor bills, financial summaries | [![Built for Hackathon](https://img.shields.io/badge/Status-Integrated-blue?style=flat-square)](#) |
 | **Playwright Automation** | Headless browser execution for web actions | [![Built for Hackathon](https://img.shields.io/badge/Status-Integrated-blue?style=flat-square)](#) |
 
-> 🛡️ *All 12 agent skills authored by AbdullahMalik17 have been independently audited and verified with **Grade A** security on [Skills Directory](https://skillsdirectory.com/authors/abdullahmalik17).* Check [BADGES.md](./BADGES.md) for the complete multi-project badge registry.
+> 🛡️ *21 agent skills authored by AbdullahMalik17 have been independently audited on Skills Directory, with 20 earning Grade A security clearance.* Check [BADGES.md](./BADGES.md) for the complete multi-project badge registry.
 
 ---
 
